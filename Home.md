@@ -1,0 +1,2 @@
+# Welcome to the PAT wiki!
+This wiki is to serve as additional documentation for the Purdue Algorithmic Trading project. It includes helpful resources, like a contribution guide and issue template, as well as information about foreign exchange trading.
